@@ -10,8 +10,7 @@ With CTE AS (
 
 
 
-    From {{ source('DEMO', 'BIKE') }}
-    where STARTED_AT !='started_at'
+    FROM {{ ref('stg_bike') }}
 )
 
 select * from CTE
