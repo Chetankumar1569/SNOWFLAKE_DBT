@@ -1,5 +1,5 @@
 WITH BIKE AS (
-    select 
+    select Distinct
     START_STATIO_ID as STATION_ID,
     START_STATION_NAME as STATION_NAME,
     START_LAT as STATION_LAT,
